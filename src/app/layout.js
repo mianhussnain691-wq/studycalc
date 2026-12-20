@@ -54,6 +54,9 @@ export const metadata = {
     index: true,
     follow: true,
   },
+    other: {
+    "google-adsense-account": "ca-pub-6649619883849244",
+  },
 };
 
 export default function RootLayout({ children }) {
